@@ -43,6 +43,7 @@ threading.Thread(target=connect, daemon=True).start()#this makes websocket conne
 main()
 root.mainloop()
 #references=blog.stackademic.com/websockets-in-python-e8f845d52640
+#livekit video calling using docker and tkinter and fastapi
 #how to send messages in websocket using tkinter
 #how to send messages in websocket using tkinter and please make this simple like donot make any ui 
 #and donot append words also and use only minimum class and function where sending and recieving
